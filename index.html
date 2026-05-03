@@ -3148,7 +3148,7 @@ function tickGotoHomeFromOut(){
 
 function doSleep(){
   G.isSleeping=true;G.aiState='SLEEP';
-  saveGame(); // オートセーブ（G.autoSaveがtrueの場合のみ保存）
+  // オートセーブ無効（ブログ公開版）
   document.getElementById('sleepOverlay').classList.add('active');
   document.getElementById('sleepMsg').textContent=`${G.name}は眠りについた。翌朝まで休みます。`;
   document.getElementById('sleepGP').textContent=G.godPoints;
